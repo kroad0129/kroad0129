@@ -31,7 +31,7 @@
 
 | 프로젝트 | 소개 | 링크 |
 | --- | --- | --- |
-| **popok** · 진행 중 | 공연예술인 프로필 플랫폼의 기존 코드베이스를 리라이트하며 구조와 안정성을 개선하고 있습니다. | [Service](https://popok.kr) |
+| **popok** | 공연예술인 프로필 플랫폼 (진행중) | [Service](https://popok.kr) |
 | **PLAYCOCK** | 7명의 운영자가 약 60명의 회원과 운동 세션·대기 팀·경기를 실시간으로 관리하는 서비스입니다. 인증·회원 관리와 세션 진행 상태를 다루는 백엔드 및 실시간 기능을 구현했습니다. | [Repository](https://github.com/kroad0129/playcock-monorepo) |
 | **SafeLease** | 임대차 계약서 PDF를 구조화하고 외부 데이터 검증과 법령 RAG를 연결한 계약 검토 보조 서비스입니다. 문서 분석 파이프라인과 백엔드 API를 구현했습니다. | [Repository](https://github.com/kroad0129/safelease) · [발표자료](https://drive.google.com/file/d/16SwzSZKo1yxeHYKdOcjoy2bZuDNXoOf3/view?usp=sharing) |
 | **OUTLINE** | 지역 문제의 제보·공감·해결 과정을 지도와 AI 요약으로 연결한 지역 이슈 플랫폼입니다. 서비스 기획과 백엔드 기능 구현에 참여했습니다. | [Repository](https://github.com/kroad0129/outline) · [발표자료](https://drive.google.com/file/d/1ng-Y9FDUSy0F7gfbOhPRd7LFtSJn9xcY/view?usp=sharing) |
